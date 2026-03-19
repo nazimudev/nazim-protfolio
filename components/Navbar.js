@@ -126,7 +126,7 @@ export default function Navbar() {
         ))}
 
         <a
-          href="https://www.upwork.com"
+          href="https://www.upwork.com/freelancers/~017da2e70fa01e6309"
           target="_blank"
           rel="noopener noreferrer"
           className="btn-upwork mt-4"

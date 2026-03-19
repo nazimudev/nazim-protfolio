@@ -27,7 +27,13 @@ export default function About() {
                     fill
                     className="object-cover rounded-3xl"
                   />
-                  <span className="text-sm font-mono text-[#475569]">@nazim_dev</span>
+                  <span
+                    className="absolute bottom-2 left-1/2 -translate-x-1/2 
+                   text-xs font-mono text-white bg-black/60 px-2 py-1 rounded-lg
+                   animate-pulse"
+                  >
+                    @nazim_dev
+                  </span>
                 </div>
 
                 {/* Decorative circles */}
